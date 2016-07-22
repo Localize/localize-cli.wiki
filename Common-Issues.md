@@ -67,3 +67,26 @@
     project: YOUR_PROJECT_KEY
     token: YOUR_API_PUBLIC_KEY
   ```
+
+## I did `localize pull` and the file doesn't have my translations.
+
+
+1. Open your config file with your editor of choice located here:
+
+  ```
+  /Users/USER_NAME/.localize/config.yml
+  ```
+
+1. Make sure that your `pull` section looks like this:
+  
+  ```
+  pull:
+    targets:
+    - file: /PATH_TO_FILE/LANGAUGE_CODE.EXTENSION
+  ```
+
+  * Your file name should only be a valid language code that is active on your project.
+    * `es.EXTENSION` - Correct
+    * `SURCE_FILE_NAME.es.EXTENSION` - Wrong
+    * `spanish.EXTENSION` - Wrong
+  * The extension needs to match the source file extension.
