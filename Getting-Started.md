@@ -27,9 +27,9 @@ If you run into any errors during install, take a look at our [Common Issues](ht
 
   It will then ask you for your `project key` which you can find at the bottom of the [API Keys](https://localizejs.com/settings/organization/api-keys) page. 
 
-  It will then ask for your `API token`, which you can gind by clicking view next to the API key you made in step 1.
+  It will then ask for your `API token`, which you can find by clicking view next to the API key you made in step 1.
 
-1. Find and open the localize config, should be at the root of your user folder, on OS X/macOS it is here: `/Users/USER_NAME/.localize/config.yml`.
+1. Find and open the localize config, should be at the root of your user folder, on OS X/MacOS it is here: `/Users/USER_NAME/.localize/config.yml`.
 
 1. Add your `pull` and `push` files.
 
