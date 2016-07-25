@@ -1,3 +1,9 @@
+# Table of Contents
+
+* [Installation](#installation)
+* [Updating](#updating)
+* [Set Up](#set-up)
+
 # Installation
 
 1. If you do not have python, install python.
