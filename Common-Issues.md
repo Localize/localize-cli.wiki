@@ -1,3 +1,14 @@
+# Table of Contents
+
+* [Installation](#installation)
+  * [RequirementParseError: Invalid requirement, parse error at "'=2.10.0'"](#requirementparseerror-invalid-requirement-parse-error-at-2100)
+* [Usage](#usage)
+  * [No configuration file found! Run the following command to create one:](#no-configuration-file-found-run-the-following-command-to-create-one)
+  * [Error: [Errno 2] No such file or directory: '/full/path/to/your/file.language.format'](#error-errno-2-no-such-file-or-directory-fullpathtoyourfilelanguageformat)
+  * [AttributeError: 'NoneType' object has no attribute 'rfind'](#attributeerror-nonetype-object-has-no-attribute-rfind)
+  * [Unauthorized for file or Resource not found for file](#unauthorized-for-file-or-resource-not-found-for-file)
+  * [I did localize pull and the file doesn't have my translations.](#i-did-localize-pull-and-the-file-doesnt-have-my-translations)
+
 # Installation
 
 ## RequirementParseError: Invalid requirement, parse error at "'=2.10.0'"
