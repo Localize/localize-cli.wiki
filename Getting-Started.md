@@ -45,11 +45,11 @@ If you run into any errors during install, take a look at our [Common Issues](ht
     - file: /PATH_TO_FILE/FILE_NAME.LANGAUGE_CODE.EXTENSION
   ```
 
-  1. Replace the `- file:` field under `push:` with the absolute path to your source file. You can have many source files by adding a new `- file` field.
+  1. Replace the `- file:` valuw under `push:` with the absolute path to your source file. You can have many source files by adding a new `- file` field.
 
-  1. Replace the `- file:` field under `pull:` with the absolute path to your new translated file. You can have many source files by adding a new `- file` field.
+  1. Replace the `- file:` path under `pull:` with the absolute path to your new translated file. You can have many source files by adding a new `- file` field.
 
-  Note: For the `pull` file, you only need to do a active language code.
+  Note: For the `pull` file, the name can only be an active language code in that project. You do not need to create this file.
 
 1. Run `localize push`
 
