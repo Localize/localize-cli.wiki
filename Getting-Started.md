@@ -48,10 +48,10 @@ If you run into any errors during install, take a look at our [Common Issues](ht
     - file: /PATH_TO_FILE/LANGAUGE_CODE.EXTENSION
   push:
     sources:
-    - file: /PATH_TO_FILE/FILE_NAME.LANGAUGE_CODE.EXTENSION
+    - file: /PATH_TO_FILE/LANGAUGE_CODE.EXTENSION
   ```
 
-  1. Replace the `- file:` valuw under `push:` with the absolute path to your source file. You can have many source files by adding a new `- file` field.
+  1. Replace the `- file:` value under `push:` with the absolute path to your source file. You can have many source files by adding a new `- file` field.
 
   1. Replace the `- file:` path under `pull:` with the absolute path to your new translated file. You can have many source files by adding a new `- file` field.
 
