@@ -7,7 +7,7 @@
 # Installation
 
 1. If you do not have python, install python.
-  - [OS X / macOS](http://docs.python-guide.org/en/latest/starting/install/osx/)
+  - [OS X / MacOS](http://docs.python-guide.org/en/latest/starting/install/osx/)
   - [Linx](http://docs.python-guide.org/en/latest/starting/install/linux/)
   - [Windows](http://docs.python-guide.org/en/latest/starting/install/win/)
 
