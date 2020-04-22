@@ -36,7 +36,7 @@
   localize init
   ```
 
-## Error: [Errno 2] No such file or directory: '/full/path/to/your/file.language.format'
+## Error: [Errno 2] No such file or directory: '/full/path/to/your/language_code.extension'
 
 1. Open your config file with your editor of choice located here:
 
@@ -48,10 +48,10 @@
   ```
   pull:
     targets:
-    - file: /full/path/to/your/file.language.format
+    - file: /full/path/to/your/language_code.extension
   push:
     sources:
-    - file: /full/path/to/your/file.language.format
+    - file: /full/path/to/your/language_code.extension
   ``` 
 
   Note: The path for `push` is your source file, and `pull` is your new translated file. You do not need to create the `pull` file.
@@ -60,7 +60,7 @@
 
 ## AttributeError: 'NoneType' object has no attribute 'rfind'
 
-1. Most likely malformated file path, or empty file path in config file. Follow [Error: [Errno 2] No such file or directory: '/full/path/to/your/file.language.format'](#error-errno-2-no-such-file-or-directory-fullpathtoyourfilelanguageformat) directions.
+1. Most likely malformated file path, or empty file path in config file. Follow [Error: [Errno 2] No such file or directory: '/full/path/to/your/language_code.extension'](#error-errno-2-no-such-file-or-directory-fullpathtoyourfilelanguageformat) directions.
 
 ## Unauthorized for file or Resource not found for file
 
